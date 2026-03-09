@@ -1,0 +1,7 @@
+temporary_screenshots/
+node_modules/
+.env
+brand_assets/
+output/
+Tuition_Brand_Assets/
+package-lock.json

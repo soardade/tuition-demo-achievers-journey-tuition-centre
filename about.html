@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Achievers Journey Tuition Centre</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              gold: '#D4A017',
+              'gold-light': '#F5E6B8',
+              'gold-dark': '#B8860B',
+              red: '#C41E3A',
+              'red-light': '#F8D7DC',
+              green: '#2E7D32',
+              'green-light': '#E8F5E9',
+              dark: '#2D2D2D',
+              cream: '#FFF8F0',
+              'warm-gray': '#F5F0EB',
+            }
+          },
+          fontFamily: {
+            heading: ['Playfair Display', 'Georgia', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hover-lift { transition: transform 0.2s ease, opacity 0.2s ease; }
+    .hover-lift:hover { transform: translateY(-4px); }
+    .hover-lift:active { transform: translateY(-1px); }
+  </style>
+</head>
+<body class="font-body text-brand-dark bg-brand-cream">
+
+  <!-- Nav Bar -->
+  <nav class="bg-brand-dark sticky top-0 z-50" style="box-shadow: 0 2px 12px rgba(45,45,45,0.15);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="brand_assets/logo.png" alt="Achievers Journey Tuition Centre" class="h-14 rounded-md">
+          <span class="text-white font-heading font-semibold text-lg hidden sm:block">Achievers Journey</span>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-gray-300 hover:text-brand-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold transition-opacity duration-200">Home</a>
+          <a href="about.html" class="text-brand-gold font-medium hover:text-brand-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold transition-opacity duration-200">About Us</a>
+          <a href="programmes.html" class="text-gray-300 hover:text-brand-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold transition-opacity duration-200">Programmes</a>
+          <a href="contact.html" class="text-gray-300 hover:text-brand-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold transition-opacity duration-200">Contact Us</a>
+        </div>
+        <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-white p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="index.html" class="block py-2 text-gray-300 hover:text-brand-gold">Home</a>
+        <a href="about.html" class="block py-2 text-brand-gold font-medium">About Us</a>
+        <a href="programmes.html" class="block py-2 text-gray-300 hover:text-brand-gold">Programmes</a>
+        <a href="contact.html" class="block py-2 text-gray-300 hover:text-brand-gold">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="bg-brand-dark py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">About <span class="text-brand-gold">Us</span></h1>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">Discover the story, values, and people behind Achievers Journey Tuition Centre</p>
+    </div>
+  </section>
+
+  <!-- Founder's Message -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <img src="https://placehold.co/500x600" alt="Founder of Achievers Journey Tuition Centre" class="rounded-xl w-full" style="box-shadow: 0 8px 30px rgba(212,160,23,0.15);">
+        </div>
+        <div>
+          <h2 class="font-heading text-3xl md:text-4xl font-bold text-brand-dark mb-6">Founder's Message</h2>
+          <div class="space-y-4 text-gray-600 leading-relaxed">
+            <p>When I founded Achievers Journey Tuition Centre, I had a simple but powerful vision: to create a learning space where every student feels empowered to reach their full potential.</p>
+            <p>Having spent years in education, I witnessed firsthand how the right guidance at the right time can transform a student's academic trajectory. Too many students struggle silently, lacking the support and confidence they need to thrive.</p>
+            <p>At Achievers Journey, we bridge that gap. Our approach combines structured lesson plans with genuine care for each student's progress. We don't just teach subjects — we build problem-solvers, critical thinkers, and lifelong learners.</p>
+            <p class="font-medium text-brand-dark">Every student's journey is unique, and we are honoured to be part of it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Methodology -->
+  <section class="py-20 bg-brand-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-center text-brand-dark mb-4">Our Methodology</h2>
+      <p class="text-gray-500 text-center mb-12 max-w-2xl mx-auto">A proven 4-step approach to academic success</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white rounded-xl p-8 relative hover-lift" style="box-shadow: 0 4px 20px rgba(46,125,50,0.08);">
+          <div class="w-12 h-12 bg-brand-green rounded-full flex items-center justify-center mb-5">
+            <span class="text-white font-bold text-lg">1</span>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-brand-dark mb-3">Assess</h3>
+          <p class="text-gray-600">We begin by understanding each student's strengths, weaknesses, and learning style through diagnostic assessments.</p>
+        </div>
+        <div class="bg-white rounded-xl p-8 relative hover-lift" style="box-shadow: 0 4px 20px rgba(46,125,50,0.08);">
+          <div class="w-12 h-12 bg-brand-green rounded-full flex items-center justify-center mb-5">
+            <span class="text-white font-bold text-lg">2</span>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-brand-dark mb-3">Plan</h3>
+          <p class="text-gray-600">Customised learning plans are crafted to target specific gaps while reinforcing existing knowledge foundations.</p>
+        </div>
+        <div class="bg-white rounded-xl p-8 relative hover-lift" style="box-shadow: 0 4px 20px rgba(46,125,50,0.08);">
+          <div class="w-12 h-12 bg-brand-green rounded-full flex items-center justify-center mb-5">
+            <span class="text-white font-bold text-lg">3</span>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-brand-dark mb-3">Teach</h3>
+          <p class="text-gray-600">Engaging, concept-driven lessons with real-world applications and exam-focused practice to build deep understanding.</p>
+        </div>
+        <div class="bg-white rounded-xl p-8 relative hover-lift" style="box-shadow: 0 4px 20px rgba(46,125,50,0.08);">
+          <div class="w-12 h-12 bg-brand-green rounded-full flex items-center justify-center mb-5">
+            <span class="text-white font-bold text-lg">4</span>
+          </div>
+          <h3 class="font-heading text-xl font-semibold text-brand-dark mb-3">Review</h3>
+          <p class="text-gray-600">Regular progress tracking and feedback loops ensure continuous improvement and sustained academic growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaching Team -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-center text-brand-dark mb-4">Our Teaching Team</h2>
+      <p class="text-gray-500 text-center mb-12 max-w-2xl mx-auto">Dedicated educators committed to your child's success</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-brand-cream rounded-xl overflow-hidden hover-lift" style="box-shadow: 0 4px 20px rgba(212,160,23,0.1);">
+          <img src="https://placehold.co/400x300" alt="Mr Daniel Tan" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-heading text-xl font-semibold text-brand-dark mb-1">Mr Daniel Tan</h3>
+            <p class="text-brand-gold font-medium text-sm mb-3">Mathematics</p>
+            <p class="text-gray-600 text-sm">NIE-trained educator with 12 years of experience specialising in O-Level and A-Level Mathematics. Passionate about making complex concepts accessible.</p>
+          </div>
+        </div>
+        <div class="bg-brand-cream rounded-xl overflow-hidden hover-lift" style="box-shadow: 0 4px 20px rgba(212,160,23,0.1);">
+          <img src="https://placehold.co/400x300" alt="Ms Sarah Lim" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-heading text-xl font-semibold text-brand-dark mb-1">Ms Sarah Lim</h3>
+            <p class="text-brand-gold font-medium text-sm mb-3">Science</p>
+            <p class="text-gray-600 text-sm">Former MOE teacher with an MSc in Chemistry. Brings hands-on experiments and real-world examples to make science engaging and memorable.</p>
+          </div>
+        </div>
+        <div class="bg-brand-cream rounded-xl overflow-hidden hover-lift" style="box-shadow: 0 4px 20px rgba(212,160,23,0.1);">
+          <img src="https://placehold.co/400x300" alt="Mr James Wong" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-heading text-xl font-semibold text-brand-dark mb-1">Mr James Wong</h3>
+            <p class="text-brand-gold font-medium text-sm mb-3">English & General Paper</p>
+            <p class="text-gray-600 text-sm">Literature graduate with 8 years of tutoring experience. Expert in essay writing, comprehension strategies, and critical analysis for GP.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-dark py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-12">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <img src="brand_assets/logo.png" alt="Achievers Journey Tuition Centre" class="h-12 rounded-md">
+            <span class="text-white font-heading font-semibold">Achievers Journey</span>
+          </div>
+          <p class="text-gray-400 text-sm">Empowering students to achieve academic excellence through personalised guidance and proven methods.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <div class="flex flex-col gap-2">
+            <a href="index.html" class="text-gray-400 hover:text-brand-gold transition-opacity duration-200">Home</a>
+            <a href="about.html" class="text-gray-400 hover:text-brand-gold transition-opacity duration-200">About Us</a>
+            <a href="programmes.html" class="text-gray-400 hover:text-brand-gold transition-opacity duration-200">Programmes</a>
+            <a href="contact.html" class="text-gray-400 hover:text-brand-gold transition-opacity duration-200">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact</h4>
+          <div class="flex flex-col gap-2 text-gray-400 text-sm">
+            <p>achieversjourney@gmail.com</p>
+            <p>aplus.achievers.bn@gmail.com</p>
+            <a href="https://www.facebook.com/Achieversjourney/" class="hover:text-brand-gold transition-opacity duration-200">Facebook Page</a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+        <p class="text-gray-500 text-sm">&copy; 2025 Achievers Journey Tuition Centre. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
